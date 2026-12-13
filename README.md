@@ -84,6 +84,14 @@ On the way you pass three finish lines, each a real place to stop with finished 
 
 **You learn by doing.** The book explains the ideas. This bootcamp is where you use them, on one company's real-looking work, in Claude. Every step ends with something you made, checked and kept.
 
+## The big idea: outcome as a service
+
+Clients and employers don't pay for the software you use. They pay for work that is done, and done right. In a [short keynote](https://www.facebook.com/share/v/1FLUJtzSXp/) in December 2026, the innovation strategist Shawn Kanungo argued that customers want to pay for "outcomes," that software is going headless (you tell an AI agent the goal, and it uses the software for you), and that AI is moving from answering prompts to working "always on in the background." That is one speaker's view, not proof, but *The AI Agent Factory* makes [outcome as a service](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/#outcome-as-a-service-the-theme-of-this-book) its main theme.
+
+This bootcamp is where that starts for you. You hand AI whole jobs, not single questions, and judge them by the result (steps 3 to 9). You set up recurring work that runs without you (step 21), under a brief you wrote and limits it can't cross (steps 17 to 19). Most of you will deliver these outcomes inside an employer, not sell them to outside clients: the month-end closed on time, the overdue invoices chased, the report on the manager's desk on Monday. Either way, your edge is the one he names: "deep vertical context" about what your clients actually do. Knowing the work is what lets you define the outcome and check it. AI does more of the doing; you stay the person who answers for the result.
+
+> **AI Workers are the means. Trusted outcomes are the value. Human accountability is the foundation.**
+
 ## Why this bootcamp
 
 - **Start from zero.** Nothing is assumed. Step 00 walks you through setting up every app and account, one click at a time, and checks you are ready before you begin.
@@ -119,6 +127,10 @@ The book and all four Panaversity programs share four [desired outcomes](docs/de
 The first desired outcome is the one the others rest on: becoming a **self-directed learner**, someone who takes responsibility for their own learning, and who is curious, reflective and persevering in the lifelong pursuit of learning, driven by passion and purpose. AI tools change every few months, so the skill that lasts is teaching yourself the next one.
 
 In every step you set your own goal, make the AI explain its work instead of just doing it, find answers yourself when you are stuck, and end with three reflection lines in `NOTES.md`: what you learned, what was hard and how you got past it, and what you will learn next on your own. **[Take charge of your own learning](docs/take-charge-of-your-own-learning.md)** shows how, with a prompt for each. Hold yourself to one rule: if you can't explain what you submit, you haven't learned it yet.
+
+## How you learn: Read, Build, Defend
+
+This bootcamp is taught with the **[Panaversity AI Learning Framework (PALF): Read, Build, Defend](docs/ai-learning-framework.md)**, the way the book and every Panaversity program work together. **Read** the book at home, for understanding. **Build** each step in your own fork, in a class or on your own, for skill. **Defend** your work, through the book's Check yourself round, project defences and grading against a public rubric, for proof that someone else can check. Classes follow the steps, not the book's chapters: you read before class, and class time goes to building, with the instructor beside you. Competence first; the certificate follows.
 
 ## Required entrepreneurial reading
 
@@ -444,7 +456,7 @@ When you finish this bootcamp and pass PCAO-F, you have a choice:
 
 ## The Panaversity programs
 
-Four hands-on programs follow *[The AI Agent Factory](https://agentfactory.panaversity.org/)*, each built in your own GitHub fork. Together they take you from managing AI Workers, to building them, to making them improve, to founding a company on them.
+Four hands-on programs, and the Academy's Part II that joins two of them, follow *[The AI Agent Factory](https://agentfactory.panaversity.org/)*, each built in your own GitHub fork. Together they take you from managing AI Workers, to building them, to making them improve, to founding a company on them.
 
 | Program | For | What you learn to do | Prepares for |
 | --- | --- | --- | --- |
@@ -452,6 +464,7 @@ Four hands-on programs follow *[The AI Agent Factory](https://agentfactory.panav
 | [Build and Sell MCP Apps: The CCDV-F Bootcamp Part I](https://github.com/panaversity/learn-mcp) | Builders, after PCAO-F | Build multi-tenant remote MCP servers and apps for Claude and ChatGPT | PCDV-F, then CCDV-F |
 | [Build and Sell Self Improving AI Workers: The CCDV-F Bootcamp Part II](https://github.com/panaversity/learn-self-improving-workers) | Builders, after Part I | Build AI Workers that hold a role, improve from feedback and are sold by the work they do | PCDV-F, then CCDV-F |
 | [The AI-Native Founders Academy: Build a Universal AI Application, Become a One-Person Unicorn](https://github.com/panaversity/learn-ai-native-startup) | Founders, alone or as a founding pair; needs no other program first | A structured venture-building academy for the AI Worker economy: take your own startup from idea to a company that runs without you | PCSF-F |
+| [Build AI Workers from Bricks: Run Anywhere, Connect to Anyone (The AI-Native Founders Academy Part II)](https://github.com/panaversity/learn-ai-worker-bricks) | Founders after the Academy, or builders after Part II (which follows Part I) | Take an AI Worker apart into bricks you own, run the same worker on a Claude runtime or an open one, proved with the same golden set, connect it to other workers and to another company's agent over A2A, let it reach people on WhatsApp and take and make payments through agents, and hand it over to a client | PCSF-P |
 
 The book's [Practise in a bootcamp](https://agentfactory.panaversity.org/how-to-use-this-book/#practise-in-a-bootcamp) says which one fits you. All four ask you to read [Sell the work, not the software](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/).
 
